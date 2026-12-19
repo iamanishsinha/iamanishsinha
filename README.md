@@ -45,6 +45,7 @@ class AnishSinha:
     interests = [
         "AI / ML",
         "IoT",
+        "Web Dev",
         "Software",
         "FinTech"
     ]
@@ -60,7 +61,7 @@ class AnishSinha:
 </td>
 <td width="45%" valign="top">
 
-I'm a **Computer Science & Business Systems** student at Pondicherry University. I like understanding systems from the inside, turning rough ideas into working prototypes, and learning by building.
+I'm a Enginnering student at Pondicherry University. I like understanding systems from the inside, turning rough ideas into working prototypes, and learning by building.
 
 **Focus**
 🧠 Artificial Intelligence
