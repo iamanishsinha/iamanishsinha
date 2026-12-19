@@ -63,12 +63,12 @@ class AnishSinha:
 
 I'm an Enginnering student at Pondicherry University.</br> I like understanding systems from the inside, turning rough ideas into working prototypes, and learning by building.
 
-**Focus**
-🧠 Artificial Intelligence
-⚙️ Software Engineering & Web Development
-📡 IoT & Connected Systems
-💳 FinTech
-🛰️ Defence & Emerging Technology
+**Focus** </br>
+🧠 Artificial Intelligence </br>
+⚙️ Software Engineering & Web Development </br>
+📡 IoT & Connected Systems </br>
+💳 FinTech </br>
+🛰️ Defence & Emerging Technology </br>
 
 </td>
 </tr>
